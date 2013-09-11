@@ -5,6 +5,7 @@
 - Image
 - Source
 - Power Generation Per Unit
+- Households served Per Unit
 - Operator: Organization
 - Distribution: Distribution
 - Price: Price
