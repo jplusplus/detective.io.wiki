@@ -6,8 +6,9 @@ The Permissions scheme we use on *Detective* is derived from the default Django'
 ## Permissions
 As we said early, each permission is defined at an `application` level. Therefor, every model of an application will be subject to one permission. 
 
+
 | Name                     | Description                   |
-| :--                      | --                            |
+| :--:                     | :--                           |
 | <app>.contribute_edit`   | Can update models on an `app` |
 | <app>.contribute_delete` | Can delete models on an `app` |
 | <app>.contribute_add`    | Can add models on an `app`    |
