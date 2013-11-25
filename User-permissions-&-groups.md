@@ -13,9 +13,7 @@ As we said early, each permission is defined at an `application` level. Therefor
 |`<app>.contribute_add`    | Can add models on an `app`    |
 
 ## Default Groups
-
-| Name        | Description                                                                                | Add  | Edit | Delete |
-| -           | -                                                                                          | :-:  | :-:  | :-:    | 
+|| Name       || Description                                                                               || Add || Edit|| Delete||
 | staff       | Super users of a detective.io, has every permission of every app of a detctive instance.   | ✓    | ✓    | ✓      |
 | editor      | Superviser of an application. Has every permission for an application                      | ✓    | ✓    | ✓      | 
 | contributor | Investigators of detective.io, allowed to feed and edit the information of one application | ✓    | ✓    | ✗      |
