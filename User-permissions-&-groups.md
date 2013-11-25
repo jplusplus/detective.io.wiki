@@ -3,6 +3,12 @@ The Permissions scheme we use on *Detective* is derived from the default Django'
 - Every permission describe an `action` on an `application` (and not a model like Django's permissions). - These permissions should be assigned to different `groups`.
 - Each user should be assigned to a group and will inherit from its permissions (this is the default behavior of the Django'spermission system). 
 
+## Actions
+Action can be resumed to the following list and represent actions possible for an application:
+- `add` - create a model on an application
+- `edit` - edit a model of an application
+- `delete` - detele a model from an application 
+
 ## Permissions
 As we said early, each permission is defined at an `application` level. Therefor, every model of an application will be subject to one permission. 
 
