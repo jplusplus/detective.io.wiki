@@ -1,6 +1,7 @@
 The Permissions scheme we use on *Detective* is derived from the default Django's permission system:
 
-- Every permission describe an `action` on an `application` (and not a model like Django's permissions). - These permissions should be assigned to different `groups`.
+- Every permission describe an `action` on an `application` (and not a model like Django's permissions). 
+- These permissions should be assigned to different `groups`.
 - Each user should be assigned to a group and will inherit from its permissions (this is the default behavior of the Django'spermission system). 
 
 ## Actions
