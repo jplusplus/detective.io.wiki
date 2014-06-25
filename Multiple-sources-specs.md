@@ -23,6 +23,8 @@ We can inspire ourselves from the basic [TodoMVC sample][todo_sample] which prop
 3. Reflect these changes on Front-End
   - change type of source input in [contributing template][topics_contribute] ```<input type="url"/>``` should become ```<input type="text"/>```
   - edit usages of `url` sources' attributes in order to have a single way of accessing sources' values (without url).
+  - change "Add source" and "Edit source" to "Add sources" and "Edit sources"
+  - change placeholder to "link to source" (assuming users will put plain text when they want to)
 
 4. Add url detection on front-end when displaying (not editing) sources
    > In order to display a link when necessary (i.e when a source item is an URL). 
@@ -31,3 +33,7 @@ We can inspire ourselves from the basic [TodoMVC sample][todo_sample] which prop
 [topics_contribute]: https://github.com/jplusplus/detective.io/blob/master/app/detective/templates/partials/topic.contribute.dj.html#L312
 
 [todo_sample]: http://todomvc.com/architecture-examples/angularjs/#/
+
+### UX suggestion (NKB)
+
+On click on "Add sources", the behavior remains as is now. On focus on the first field, a second, empty field appears right below the first one, and the form .add-source-form expands accordingly downwards. On focus on the second field, a third field appears, etc.
