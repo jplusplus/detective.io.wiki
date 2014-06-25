@@ -8,8 +8,11 @@ We would like to enhance this feature in order to be able to:
 - add multiple sources on every field 
 - add non-URL sources (like book reference for instance)
 
+## Design & UX
+In order to keep a good user experience we want this feature to be a breeze to use by avoiding user clicks & loadings. 
+We can inspire ourselve from the basic [TodoMVC sample][todo_sample] which propose a really simple interface to edit list. 
 
-## Mockup(s)
+
 
 ## Intervention plan
 1. Change `detective.topcis.common.models.FieldSource` data modeling
@@ -25,3 +28,5 @@ We would like to enhance this feature in order to be able to:
 
 [source_url_usage]: https://github.com/jplusplus/detective.io/blob/master/app/detective/individual.py#L466
 [topics_contribute]: https://github.com/jplusplus/detective.io/blob/master/app/detective/templates/partials/topic.contribute.dj.html#L312
+
+[todo_sample]: http://todomvc.com/architecture-examples/angularjs/#/
