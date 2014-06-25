@@ -9,7 +9,8 @@ We would like to enhance this feature in order to be able to:
 - add non-URL sources (like book reference for instance)
 
 
-## Mockups
+## Mockup(s)
 
-## Attack plan
-1. 
+## Intervention plan
+API / data modeling should already be sufficient for this feature, the major work lies in front-end changes.
+2.
