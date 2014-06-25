@@ -10,9 +10,7 @@ We would like to enhance this feature in order to be able to:
 
 ## Design & UX
 In order to keep a good user experience we want this feature to be a breeze to use by avoiding user clicks & loading. 
-We can inspire ourselves from the basic [TodoMVC sample][todo_sample] which propose a really simple interface to edit list. 
-
-
+We can inspire ourselves from the basic [TodoMVC sample][todo_sample] which propose a really simple interface to edit a list. 
 
 ## Intervention plan
 1. Change `detective.topcis.common.models.FieldSource` data modeling
