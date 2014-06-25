@@ -17,7 +17,11 @@ We would like to enhance this feature in order to be able to:
   - add a `source` generic text attribute 
 
 2. Reflect these changes on API
-  - `detective.individual.IndividualResource.get_patch` method is [using][source_url_usage] `FieldSource.url` model attribute.
+  - `detective.individual.IndividualResource.get_patch` method [is using][source_url_usage] previous `url` model attribute.
+ 
+3. Reflect these changes on Front-End
+  - change type of source input in [contributing template][topics_contribute]
 
 
 [source_url_usage]: https://github.com/jplusplus/detective.io/blob/master/app/detective/individual.py#L466
+[topics_contribute]: https://github.com/jplusplus/detective.io/blob/master/app/detective/templates/partials/topic.contribute.dj.html#L312
