@@ -24,7 +24,7 @@ We can inspire ourselves from the basic [TodoMVC sample][todo_sample] which prop
   - change type of source input in [contributing template][topics_contribute] ```<input type="url"/>``` should become ```<input type="text"/>```
   - edit usages of `url` sources' attributes in order to have a single way of accessing sources' values (without url).
 
-4. Add url detection on front-end  
+4. Add url detection on front-end when displaying (not editing) sources
    > In order to display a link when necessary (i.e when a source item is an URL). 
 
 [source_url_usage]: https://github.com/jplusplus/detective.io/blob/master/app/detective/individual.py#L466
