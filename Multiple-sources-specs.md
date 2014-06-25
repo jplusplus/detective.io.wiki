@@ -1,5 +1,5 @@
 ## Description 
-In detective.io contributing formulars, every entity field can be sourced to a single URL. 
+In Detective.io contributing forms, every entity field can be sourced to a single URL. 
 
 ![Imgur](http://i.imgur.com/7PwkUaV.png)
 
@@ -9,8 +9,8 @@ We would like to enhance this feature in order to be able to:
 - add non-URL sources (like book reference for instance)
 
 ## Design & UX
-In order to keep a good user experience we want this feature to be a breeze to use by avoiding user clicks & loadings. 
-We can inspire ourselve from the basic [TodoMVC sample][todo_sample] which propose a really simple interface to edit list. 
+In order to keep a good user experience we want this feature to be a breeze to use by avoiding user clicks & loading. 
+We can inspire ourselves from the basic [TodoMVC sample][todo_sample] which propose a really simple interface to edit list. 
 
 
 
