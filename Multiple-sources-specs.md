@@ -23,7 +23,8 @@ We can inspire ourselves from the basic [TodoMVC sample][todo_sample] which prop
   - `detective.individual.IndividualResource.get_patch` method [is using][source_url_usage] previous `url` model attribute.
  
 3. Reflect these changes on Front-End
-  - change type of source input in [contributing template][topics_contribute]
+  - change type of source input in [contributing template][topics_contribute] ```<input type="url"/>``` should become ```<input type="text"/>```
+  - edit usages of `url` sources' attributes in order to have a single way of accessing sources' values (without url).
 
 
 [source_url_usage]: https://github.com/jplusplus/detective.io/blob/master/app/detective/individual.py#L466
