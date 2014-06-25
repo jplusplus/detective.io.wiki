@@ -12,5 +12,12 @@ We would like to enhance this feature in order to be able to:
 ## Mockup(s)
 
 ## Intervention plan
-API / data modeling should already be sufficient for this feature, the major work lies in front-end changes.
-2.
+1. Change `detective.topcis.common.models.FieldSource` data modeling
+  - delete `url` model attribute 
+  - add a `source` generic text attribute 
+
+2. Reflect these changes on API
+  - `detective.individual.IndividualResource.get_patch` method is [using][source_url_usage] `FieldSource.url` model attribute.
+
+
+[source_url_usage]: https://github.com/jplusplus/detective.io/blob/master/app/detective/individual.py#L466
