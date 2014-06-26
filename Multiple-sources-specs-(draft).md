@@ -33,7 +33,8 @@ You can check mockups & behavior on [these mockups][moqups_dio]
   - change "Add source" and "Edit source" to "Add sources" and "Edit sources"
   - change placeholder to "link to source" (assuming users will put plain text when they want to)
 
-4. Add url detection on front-end when displaying (not editing) sources
+4. Implement new source list system (check [mockups][moqups_dio])
+5. Add url detection on front-end when displaying (not editing) sources
    > In order to display a link when necessary (i.e when a source item is an URL). 
 
 [source_url_usage]: https://github.com/jplusplus/detective.io/blob/master/app/detective/individual.py#L466
