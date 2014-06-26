@@ -8,10 +8,13 @@ We would like to enhance this feature in order to be able to:
 - add multiple sources on every field 
 - add non-URL sources (like book reference for instance)
 
-## Design & UX
+## User Experience
 In order to keep a good user experience we want this feature to be a breeze to use by avoiding user clicks & loading. 
-We can inspire ourselves from the basic [TodoMVC sample][todo_sample] which propose a really simple interface to edit a list.  
-We can also look at [Google Keep][gkeep] TODO list system which propose a really nice list item adding/deletion mechanism. 
+We can inspire ourselves from [Google Keep][gkeep] which propose an interesting TODO list system with a silk list item adding/deletion mechanism.
+- Typing in the last list item will produce creation of new item, 
+- Typing `del` key in an empty item will produce its deletion. 
+
+## Mockups
 You can check mockups & behavior on [this mockups][moqups_dio]
 
 
