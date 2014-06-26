@@ -12,7 +12,8 @@ We would like to enhance this feature in order to be able to:
 In order to keep a good user experience we want this feature to be a breeze to use by avoiding user clicks & loading. 
 We can inspire ourselves from [Google Keep][gkeep] which propose an interesting TODO list system with a silk list item adding/deletion mechanism.
 - Typing in the last list item will produce creation of new item, 
-- Typing `del` key in an empty item will produce its deletion. 
+- Typing `backspace` key in an empty item will produce its deletion. 
+- Typing `del` key at the end of an item will behave like a text editor at the end of a line, it will gather the following lines upside.
 
 ## Mockups
 You can check mockups & behavior on [these mockups][moqups_dio]
