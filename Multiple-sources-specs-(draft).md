@@ -10,7 +10,9 @@ We would like to enhance this feature in order to be able to:
 
 ## Design & UX
 In order to keep a good user experience we want this feature to be a breeze to use by avoiding user clicks & loading. 
-We can inspire ourselves from the basic [TodoMVC sample][todo_sample] which propose a really simple interface to edit a list. 
+We can inspire ourselves from the basic [TodoMVC sample][todo_sample] which propose a really simple interface to edit a list.
+You can check mockups & behavior on [this mockups][moqups_dio]
+
 
 ## Intervention plan
 1. Change `detective.topcis.common.models.FieldSource` data modeling
@@ -33,7 +35,7 @@ We can inspire ourselves from the basic [TodoMVC sample][todo_sample] which prop
 [topics_contribute]: https://github.com/jplusplus/detective.io/blob/master/app/detective/templates/partials/topic.contribute.dj.html#L312
 
 [todo_sample]: http://todomvc.com/architecture-examples/angularjs/#/
-
+[moqups_dio]: https://moqups.com/pbellon/FHRENC3a
 ### UX suggestion (NKB)
 
 On click on "Add sources", the behavior remains as is now. On focus on the first field, a second, empty field appears right below the first one, and the form .add-source-form expands accordingly downwards. On focus on the second field, a third field appears, etc.
