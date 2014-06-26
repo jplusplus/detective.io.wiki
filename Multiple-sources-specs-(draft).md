@@ -15,7 +15,7 @@ We can inspire ourselves from [Google Keep][gkeep] which propose an interesting 
 - Typing `del` key in an empty item will produce its deletion. 
 
 ## Mockups
-You can check mockups & behavior on [this mockups][moqups_dio]
+You can check mockups & behavior on [these mockups][moqups_dio]
 
 
 ## Intervention plan
