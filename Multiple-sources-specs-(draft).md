@@ -10,7 +10,8 @@ We would like to enhance this feature in order to be able to:
 
 ## Design & UX
 In order to keep a good user experience we want this feature to be a breeze to use by avoiding user clicks & loading. 
-We can inspire ourselves from the basic [TodoMVC sample][todo_sample] which propose a really simple interface to edit a list. We can also look at [Google Keep][gkeep] TODO list system which propose a really nice list item adding/deletion mechanism. 
+We can inspire ourselves from the basic [TodoMVC sample][todo_sample] which propose a really simple interface to edit a list.  
+We can also look at [Google Keep][gkeep] TODO list system which propose a really nice list item adding/deletion mechanism. 
 You can check mockups & behavior on [this mockups][moqups_dio]
 
 
