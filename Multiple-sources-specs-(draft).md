@@ -13,10 +13,10 @@ In order to keep a good user experience we want this feature to be a breeze to u
 We can inspire ourselves from [Google Keep][gkeep] which propose an interesting TODO list system with a silk list item adding/deletion mechanism.
 - Typing in the last list item will produce creation of new item, 
 - Typing `backspace` key in an empty item will produce its deletion. 
-- Typing `del` key at the end of an item will behave like a text editor at the end of a line, it will gather the following lines upside. In my opinion this point should come last in our priority list.  
+- Typing `del` key at the end of an item will behave like a text editor at the end of a line, it will make up  the following lines. In my opinion this point in optional and should come last in our priority list.
 
 ## Mockups
-You can check mockups & behavior on [these mockups][moqups_dio]
+You can check mock-ups & behavior on [these mock-ups][moqups_dio]
 
 
 ## Intervention plan
@@ -33,7 +33,7 @@ You can check mockups & behavior on [these mockups][moqups_dio]
   - change "Add source" and "Edit source" to "Add sources" and "Edit sources"
   - change placeholder to "link to source" (assuming users will put plain text when they want to)
 
-4. Implement new source list system (check [mockups][moqups_dio])
+4. Implement new source list system (check [mock-ups][moqups_dio])
 5. Add url detection on front-end when displaying (not editing) sources
    > In order to display a link when necessary (i.e when a source item is an URL). 
 
