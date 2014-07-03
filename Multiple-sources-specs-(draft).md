@@ -30,11 +30,14 @@ You can check mock-ups & behavior on [these mock-ups][moqups_dio]
 3. Reflect these changes on Front-End
   - change type of source input in [contributing template][topics_contribute] ```<input type="url"/>``` should become ```<input type="text"/>```
   - edit usages of `url` sources' attributes in order to have a single way of accessing sources' values (without url).
-  - change "Add source" and "Edit source" to "Add sources" and "Edit sources"
-  - change placeholder to "link to source" (assuming users will put plain text when they want to)
 
 4. Implement new source list system (check [mock-ups][moqups_dio])
-5. Add url detection on front-end when displaying (not editing) sources
+
+5. Reflect new system on front-end by
+  - changing "Add source" and "Edit source" to "Add sources" and "Edit sources"
+  - changing source input placeholder to "link to source" (assuming users will put plain text when they want to)
+
+6. Add url detection on front-end when displaying (not editing) sources
    > In order to display a link when necessary (i.e when a source item is an URL). 
 
 [source_url_usage]: https://github.com/jplusplus/detective.io/blob/master/app/detective/individual.py#L466
