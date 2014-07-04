@@ -30,12 +30,12 @@ Multiple options are possible to display a source list.
 #### Wiki-like sources
 We can inspire ourself from wiki (ex: `¹,²,³`) reference system and gather every 
 source at the bottom of the sourced entity. 
-![Imgur](http://i.imgur.com/eeMMJv7.png)
+![Imgur](http://i.imgur.com/rE6wGTY.png)
 
 #### Popover or tooltip
 One of the easiest possibility is to keep current `source` link on every sourced 
 field then use a popover or a tooltip to display sources
-![Imgur](http://i.imgur.com/fHk8d9q.png)
+![Imgur](http://i.imgur.com/h2fgpOm.png)
 
 ## Mockups
 You can check mock-ups & behavior on [these mock-ups][moqups_dio]
