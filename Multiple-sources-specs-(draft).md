@@ -9,15 +9,33 @@ We would like to enhance this feature in order to be able to:
 - add non-URL sources (like book reference for instance)
 
 ## User Experience
-In order to keep a good user experience we want this feature to be a breeze to use by avoiding user clicks & loading.  
+In order to keep a good user experience we want this feature to be a breeze to 
+use by avoiding user clicks & loading.  
 
 ### Source editing
-We can inspire ourselves from [Google Keep][gkeep] which propose an interesting TODO list system with a silk list item adding/deletion mechanism: 
+We can inspire ourselves from [Google Keep][gkeep] which propose an interesting 
+TODO list system with a silk list item adding/deletion mechanism: 
 - Typing in the last list item will produce creation of new item, 
 - Typing `backspace` key in an empty item will produce its deletion. 
-- Typing `del` key at the end of an item will behave like a text editor at the end of a line, it will make up  the following lines. In my opinion this point in optional and should come last in our priority list.
+- Typing `del` key at the end of an item will behave like a text editor at the 
+  end of a line, it will make up  the following lines. In my opinion this point 
+  in optional and should come last in our priority list.
 
-For the first version of this feature we will skip the last 2 points of Keep's TODO system. Source deletion will be perform thanks to a button. 
+For the first iteration of this feature we will skip the last 2 points of Keep's 
+TODO system. Source deletion will be ensured  thanks by a 'delete' button.  
+
+### Source displaying
+Multiple options are possible to display a source list. 
+
+#### Wiki-like sources
+We can inspire ourself from wiki (ex: `¹,²,³`) reference system and gather every 
+source at the bottom of the sourced entity. 
+![Imgur](http://i.imgur.com/eeMMJv7)
+
+#### Popover or tooltip
+One of the easiest possibility is to keep current `source` link on every sourced 
+field then use a popover or a tooltip to display sources
+![Imgur](http://i.imgur.com/fHk8d9q.png)
 
 ## Mockups
 You can check mock-ups & behavior on [these mock-ups][moqups_dio]
