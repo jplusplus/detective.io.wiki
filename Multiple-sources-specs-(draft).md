@@ -28,7 +28,7 @@ TODO system. Source deletion will be ensured  thanks by a 'delete' button.
 Multiple options are possible to display a source list. 
 
 #### Wiki-like sources
-We can inspire ourself from wiki (ex: `¹,²,³`) reference system and gather every 
+We can inspire ourself from wiki reference system and gather every 
 source at the bottom of the sourced entity. 
 ![Imgur](http://i.imgur.com/rE6wGTY.png)
 
