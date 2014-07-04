@@ -30,7 +30,7 @@ Multiple options are possible to display a source list.
 #### Wiki-like sources
 We can inspire ourself from wiki (ex: `¹,²,³`) reference system and gather every 
 source at the bottom of the sourced entity. 
-![Imgur](http://i.imgur.com/eeMMJv7)
+![Imgur](http://i.imgur.com/eeMMJv7.png)
 
 #### Popover or tooltip
 One of the easiest possibility is to keep current `source` link on every sourced 
