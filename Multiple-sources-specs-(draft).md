@@ -42,24 +42,24 @@ You can check mock-ups & behavior on [these mock-ups][moqups_dio]
 
 
 ## Intervention plan
-1. Change `detective.topcis.common.models.FieldSource` data modeling
-  - delete `url` model attribute 
-  - add a `source` generic text attribute 
+1. Change `detective.topcis.common.models.FieldSource` data modeling [] 
+  - delete `url` model attribute []
+  - add a `source` generic text attribute [] 
 
-2. Reflect these changes on API
+2. Reflect these changes on API [ ]
   - `detective.individual.IndividualResource.get_patch` method [is using][source_url_usage] previous `url` model attribute.
  
-3. Reflect these changes on Front-End
+3. Reflect these changes on Front-End [ ]
   - change type of source input in [contributing template][topics_contribute] ```<input type="url"/>``` should become ```<input type="text"/>```
   - edit usages of `url` sources' attributes in order to have a single way of accessing sources' values (without url).
 
-4. Implement new source list system (check [mock-ups][moqups_dio])
+4. Implement new source list system (check [mock-ups][moqups_dio]) [ ]
 
-5. Reflect new system on front-end by
+5. Reflect new system on front-end by [ ]
   - changing "Add source" and "Edit source" to "Add sources" and "Edit sources"
   - changing source input placeholder to "link to source" (assuming users will put plain text when they want to)
 
-6. Add url detection on front-end when displaying (not editing) sources
+6. Add url detection on front-end when displaying (not editing) sources [ ]
    > In order to display a link when necessary (i.e when a source item is an URL). 
 
 [source_url_usage]: https://github.com/jplusplus/detective.io/blob/master/app/detective/individual.py#L466
