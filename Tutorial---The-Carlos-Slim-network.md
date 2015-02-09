@@ -5,7 +5,7 @@ The first step is to login or create an account. To create an account, go to det
 ![Account created](.png)
 Detective.io will send you an activation link. Click on it to validate your account. 
 ![Activate](http://i.imgur.com/lTLZAGC.png)
-!(http://i.imgur.com/ucWHtwo.png)
+![Activated](http://i.imgur.com/ucWHtwo.png)
 You can then login at detective.io/login.
 ![Login](http://i.imgur.com/7EZyNSv.png)
 ## Create a data collection
@@ -13,39 +13,39 @@ You are now on your Dashboard, where you can start a new data collection. Click 
 ![Dashboard](http://i.imgur.com/iZPtpIK.png)
 ## Choose a data structure template
 At this step, we will choose the structure of the data collection. In this example, we will investigate Carlos Slim’s family and businesses. The template that includes these data models is Corporate Networks.
-!(http://i.imgur.com/X4AXkJH.png)
+![Choose template](http://i.imgur.com/X4AXkJH.png)
 Click “Customize” when you’re done.
-!(http://i.imgur.com/HRAM27v.png)
+![Click Customize](http://i.imgur.com/HRAM27v.png)
 ## Customize the data structure
 This step lets you see and customize your data structure. You see on the left panel what your data structure looks like. You can also modify the data structure. 
-!(http://i.imgur.com/pIHS4AO.png)
+![Edit data structure](http://i.imgur.com/pIHS4AO.png)
 In this case, we will add “Non-profit Organizations” to the data structure, because Carlos Slim uses them to extend his influence. To do so, click on “Add a new data model” on the right hand side.
-!(http://i.imgur.com/EwtLtbW.png)
+![Add data model](http://i.imgur.com/EwtLtbW.png)
 Type in “Non-Profit” as the name. 
-!(http://i.imgur.com/5Z7XykB.png)
+![Add non profit as name](http://i.imgur.com/5Z7XykB.png)
 The first property of this data model is the name, because all of the items “Non-Profit” must have a name (e.g “Carlos Slim Health Institute”). Add the other properties you will need for your investigation, such as “address”. For each new property, you need a data type. “Short text” is the default option.
-!(http://i.imgur.com/WYErZcC.png)
+![Add address](http://i.imgur.com/WYErZcC.png)
 Add also the date the Non-Profit was established as “date founded”. Here, change the data type to “date”.
-!(http://i.imgur.com/kDJ8eiu.png)
+![Add founded](http://i.imgur.com/kDJ8eiu.png)
 When you’re done, click “Save”.
-!(http://i.imgur.com/PVZpU6h.png)
+![Save](http://i.imgur.com/PVZpU6h.png)
 You now need to add the relationships between the Non-Profits and the other data model. We’ll start by adding a relationship for people who are on the board of an Non-Profit. Click “Add new relationship”.
 Indicate what are the two data models linked by the new relationship. In this case, it will be “Person” and “Non-Profit”.
-!(http://i.imgur.com/9QLrTcn.png)
+![Add rel](http://i.imgur.com/9QLrTcn.png)
 Give a name to your relationship. Here, the name will be “Sits on the board”, because the relationship is from a Person to a Non-Profit. Think of it as the sentence “a **Person** _Sits on the board_ of a **Non-Profit** ”. The reverse relationship is the name for the relationship that goes in the opposite direction, from a Non-Profit to a Person. Let’s call it “Directors”.
-!(http://i.imgur.com/RJgDMbk.png)
+![Add names](http://i.imgur.com/RJgDMbk.png)
 Relationships can also have properties, called _fields_ . Let’s add “from” and “to” as the properties of this relationship, in order to indicate the dates when a person started to sit on the board of a Non-Profit and the date she resigned.
-!(http://i.imgur.com/Y4v3XV9.png)
+![Add fields](http://i.imgur.com/Y4v3XV9.png)
 Click “Save” when you’re done.
 Let’s add a a new data model to our data structure before we get started, real estate.
-!(http://i.imgur.com/qYmvLg1.png)
+![Add real estate](http://i.imgur.com/qYmvLg1.png)
 And a few more relationships:
-Person owns Real Estate
-Company owns Real Estate
-Non-Proft owns Real Estate
-Person involved in Real Estate (with property “type of involvment”)
-Company involved in Real Estate (with property “type of involvment”)
-Non-Profit owns Non-Profit
+* Person owns Real Estate
+* Company owns Real Estate
+* Non-Proft owns Real Estate
+* Person involved in Real Estate (with property “type of involvment”)
+* Company involved in Real Estate (with property “type of involvment”)
+* Non-Profit owns Non-Profit
 !(http://i.imgur.com/178Lfwq.png)
 Once you’re done, click “Describe”.
 ## Give a name to your data collection
