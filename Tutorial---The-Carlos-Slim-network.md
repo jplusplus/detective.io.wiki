@@ -54,6 +54,7 @@ And a few more relationships:
 * Person involved in Real Estate (with property “type of involvment”)
 * Company involved in Real Estate (with property “type of involvment”)
 * Non-Profit owns Non-Profit
+
 [![final structure](http://i.imgur.com/178Lfwq.png)](http://i.imgur.com/178Lfwq.png)
 Once you’re done, click “Describe”.
 
