@@ -1,5 +1,7 @@
 In this tutorial, we will use Detective.io to visualize the network around Carlos Slim’s family. Carlos Slim is an oligarch based in Mexico, whose tentacles extend to many facets of the Mexican society.
+
 # Sign up or log in
+
 The first step is to login or create an account. To create an account, go to detective.io/signup. You will need a valid email address. 
 [![Signup](http://i.imgur.com/SsgHqv7.png)](http://i.imgur.com/SsgHqv7.png)
 [![Account created](.png)](.png)
@@ -8,15 +10,21 @@ Detective.io will send you an activation link. Click on it to validate your acco
 [![Activated](http://i.imgur.com/ucWHtwo.png)](http://i.imgur.com/ucWHtwo.png)
 You can then login at detective.io/login.
 [![Login](http://i.imgur.com/7EZyNSv.png)](http://i.imgur.com/7EZyNSv.png)
+
 # Create a data collection
+
 You are now on your Dashboard, where you can start a new data collection. Click on “Create new data collection”.
 [![Dashboard](http://i.imgur.com/iZPtpIK.png)](http://i.imgur.com/iZPtpIK.png)
+
 # Choose a data structure template
+
 At this step, we will choose the structure of the data collection. In this example, we will investigate Carlos Slim’s family and businesses. The template that includes these data models is Corporate Networks.
 [![Choose template](http://i.imgur.com/X4AXkJH.png)](http://i.imgur.com/X4AXkJH.png)
 Click “Customize” when you’re done.
 [![Click Customize](http://i.imgur.com/HRAM27v.png)](http://i.imgur.com/HRAM27v.png)
+
 # Customize the data structure
+
 This step lets you see and customize your data structure. You see on the left panel what your data structure looks like. You can also modify the data structure. 
 [![Edit data structure](http://i.imgur.com/pIHS4AO.png)](http://i.imgur.com/pIHS4AO.png)
 In this case, we will add “Non-profit Organizations” to the data structure, because Carlos Slim uses them to extend his influence. To do so, click on “Add a new data model” on the right hand side.
@@ -48,13 +56,17 @@ And a few more relationships:
 * Non-Profit owns Non-Profit
 [![final structure](http://i.imgur.com/178Lfwq.png)](http://i.imgur.com/178Lfwq.png)
 Once you’re done, click “Describe”.
-## Give a name to your data collection
+
+# Give a name to your data collection
+
 You can now name your data collection and give it a cover picture. The cover picture must be hosted online already. In this case, we can take a picture from Wikipedia [at this address](http://upload.wikimedia.org/wikipedia/commons/b/b4/Carlos_Slim_Helu.jpg).
 [![add name](http://i.imgur.com/qVSu09h.png)](http://i.imgur.com/qVSu09h.png)
 You can also decide to make your data collection private.
 When you’re done, click “Create the data collection”.
 [![create data collection](http://i.imgur.com/w8xWqma.png)](http://i.imgur.com/w8xWqma.png)
+
 # Add data
+
 You’re now all set to add data.
 Click “Add items”.
 [![add items](http://i.imgur.com/LCjKbW2.png)](http://i.imgur.com/LCjKbW2.png)
@@ -69,13 +81,17 @@ You can also add relationships with other people. Go down to “Is parent of” 
 You see that it automatically creates the files for Patrick and Marco Antonio below.
 For each of the three, you can add a relationship with Grupo Carso, Slim’s main holding. Under “Is a Director of”, you can create “Grupo Carso”.
 [![add Grupo Carso](http://i.imgur.com/MlYGZ6X.png)](http://i.imgur.com/MlYGZ6X.png)
+
 # See the network
+
 Once you have added information, you can click on “See in details” to go to the front-end of your data collection.
 [![See in details](http://i.imgur.com/4jtv8NZ.png)](http://i.imgur.com/4jtv8NZ.png)
 Click on “Network” to visualize the network.
 [![Network](http://i.imgur.com/vy3plFA.png)](http://i.imgur.com/vy3plFA.png)
 [![Network](http://i.imgur.com/OskW58A.png)](http://i.imgur.com/OskW58A.png)
+
 # Invite co-workers
+
 Adding data takes time. That’s why it’s easier to work as a team. To invite people, go back to your Dashboard by clicking on the menu on the left hand side.
 [![Add collaborators](http://i.imgur.com/MWLdyti.png)](http://i.imgur.com/MWLdyti.png)
 Click on Collaborators.
@@ -84,7 +100,9 @@ You can here invite people by adding their email addresses or their usernames.
 [![Add collab](http://i.imgur.com/hNgRUdc.png)](http://i.imgur.com/hNgRUdc.png)
 Once you have added a user, you can make it Admin, so that she can invite other users, or simply Contributor.
 [![Add collaborators](http://i.imgur.com/KpUxceb.png)](http://i.imgur.com/KpUxceb.png)
+
 # Investigate
+
 You’re now all set to aggregate all the information you can find and explore the influence network you build! [See it here](https://www.detective.io/nkb2/carlos-slims-network/network/).
 [![Network](http://i.imgur.com/trDtn1l.png)](http://i.imgur.com/trDtn1l.png)
 You have more features to explore, such as importing CSV files, using the graph search engine or embedding the network visualizations. Stay tuned for the next tutorials!
