@@ -58,6 +58,8 @@ And a few more relationships:
 [![final structure](http://i.imgur.com/178Lfwq.png)](http://i.imgur.com/178Lfwq.png)
 Once you’re done, click “Describe”.
 
+Don't worry too much about your data structure though, you can always change it later.
+
 # Give a name to your data collection
 
 You can now name your data collection and give it a cover picture. The cover picture must be hosted online already. In this case, we can take a picture from Wikipedia [at this address](http://upload.wikimedia.org/wikipedia/commons/b/b4/Carlos_Slim_Helu.jpg).
